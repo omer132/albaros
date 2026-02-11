@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>References | Albatros Marine</title>
+    <meta
+      name="description"
+      content="Reference projects across dry dock, retrofit, emergency repair and offshore segments by Albatros Marine."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="references">
+    <div class="page-transition"></div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">A</span>
+          <span class="logo-text">
+            Albatros
+            <span>Marine</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span><span></span>
+          </button>
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="products.html" class="nav-link">Products</a></li>
+            <li>
+              <a href="references.html" class="nav-link is-active"
+                >References</a
+              >
+            </li>
+            <li><a href="press.html" class="nav-link">Press Room</a></li>
+            <li><a href="company.html" class="nav-link">Company</a></li>
+            <li><a href="contact.html" class="nav-link nav-cta">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container page-hero-inner" data-reveal>
+          <p class="eyebrow">References</p>
+          <h1>Projects that define our standard.</h1>
+          <p>
+            A selection of dry dock, retrofit and emergency repair projects
+            delivered for leading shipowners and operators.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar" data-reveal>
+            <button class="filter-chip is-active" data-filter="all">
+              All
+            </button>
+            <button class="filter-chip" data-filter="drydock">Dry Dock</button>
+            <button class="filter-chip" data-filter="emergency">
+              Emergency
+            </button>
+            <button class="filter-chip" data-filter="retrofit">Retrofit</button>
+          </div>
+
+          <div class="reference-grid">
+            <article
+              class="reference-card"
+              data-category="drydock"
+              data-reveal
+            >
+              <h3>Panamax bulk carrier full dry dock</h3>
+              <p>Hull treatment, cargo gear overhaul and BWTS retrofit.</p>
+              <span class="pill">Dry Dock</span>
+            </article>
+
+            <article
+              class="reference-card"
+              data-category="emergency"
+              data-reveal
+            >
+              <h3>Offshore support vessel hull damage</h3>
+              <p>Afloat steel renewals to restore structural integrity.</p>
+              <span class="pill">Emergency</span>
+            </article>
+
+            <article
+              class="reference-card"
+              data-category="retrofit"
+              data-reveal
+            >
+              <h3>Scrubber retrofit program</h3>
+              <p>Multi-vessel turnkey engineering and installation.</p>
+              <span class="pill">Retrofit</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-before-after">
+        <div class="container before-after-grid" data-reveal>
+          <div class="before-after-copy">
+            <p class="eyebrow">Before / After</p>
+            <h2>From incident to renewed performance.</h2>
+            <p>
+              Interactive comparison showcasing the transformation of a damaged
+              hull section after structural repairs and coating.
+            </p>
+          </div>
+          <div class="before-after-wrapper">
+            <div class="before-after-image">
+              <div class="before-layer"></div>
+              <div class="after-layer"></div>
+              <input
+                type="range"
+                min="0"
+                max="100"
+                value="50"
+                class="before-after-slider"
+                aria-label="Before after slider"
+              />
+            </div>
+            <div class="before-after-labels">
+              <span>Before</span>
+              <span>After</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-mark">A</span>
+            <span class="logo-text">
+              Albatros
+              <span>Marine</span>
+            </span>
+          </div>
+          <p>
+            Premium ship repair and marine engineering partner for the global
+            maritime industry.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="references.html">References</a></li>
+            <li><a href="press.html">Press Room</a></li>
+            <li><a href="company.html">Company</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-meta">
+          <h4>Contact</h4>
+          <p>24/7 Operations Desk</p>
+          <p><a href="mailto:ops@albatros-marine.com">ops@albatros-marine.com</a></p>
+          <p><a href="tel:+900000000000">+90 (000) 000 00 00</a></p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span id="year"></span> Albatros Marine. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
+

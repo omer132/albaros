@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Albatros Marine</title>
+    <meta
+      name="description"
+      content="Contact Albatros Marine for ship repair, dry dock, engineering and emergency marine services."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="contact">
+    <div class="page-transition"></div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">A</span>
+          <span class="logo-text">
+            Albatros
+            <span>Marine</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span><span></span>
+          </button>
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="products.html" class="nav-link">Products</a></li>
+            <li><a href="references.html" class="nav-link">References</a></li>
+            <li><a href="press.html" class="nav-link">Press Room</a></li>
+            <li><a href="company.html" class="nav-link">Company</a></li>
+            <li>
+              <a href="contact.html" class="nav-link nav-cta is-active"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container page-hero-inner" data-reveal>
+          <p class="eyebrow">Contact</p>
+          <h1>Let’s coordinate your next call to port.</h1>
+          <p>
+            Share your project or incident details and our marine engineers will
+            respond promptly.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <div class="contact-form-wrapper" data-reveal>
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="name">Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                    placeholder="John Doe"
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="company">Company</label>
+                  <input
+                    type="text"
+                    id="company"
+                    name="company"
+                    placeholder="Shipping / Management / Owner"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    placeholder="you@company.com"
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="phone">Phone</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="+90 ..."
+                  />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="subject">Subject</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  required
+                  placeholder="Dry dock, retrofit, emergency..."
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  placeholder="Briefly describe your vessel, location and required support."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn primary full-width">
+                Send Message
+              </button>
+              <p class="form-status" id="form-status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <aside class="contact-info" data-reveal>
+            <h2>24/7 Operations Desk</h2>
+            <p>
+              For urgent situations, please call our operations team directly.
+            </p>
+            <p><a href="tel:+900000000000">+90 (000) 000 00 00</a></p>
+            <p>
+              <a href="mailto:ops@albatros-marine.com"
+                >ops@albatros-marine.com</a
+              >
+            </p>
+
+            <h3>Office</h3>
+            <p>
+              Albatros Marine<br />
+              Example Street 10<br />
+              Istanbul · Türkiye
+            </p>
+
+            <div class="map-placeholder">
+              <p>Google Map Placeholder</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-mark">A</span>
+            <span class="logo-text">
+              Albatros
+              <span>Marine</span>
+            </span>
+          </div>
+          <p>
+            Premium ship repair and marine engineering partner for the global
+            maritime industry.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="references.html">References</a></li>
+            <li><a href="press.html">Press Room</a></li>
+            <li><a href="company.html">Company</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-meta">
+          <h4>Contact</h4>
+          <p>24/7 Operations Desk</p>
+          <p><a href="mailto:ops@albatros-marine.com">ops@albatros-marine.com</a></p>
+          <p><a href="tel:+900000000000">+90 (000) 000 00 00</a></p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span id="year"></span> Albatros Marine. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products | Albatros Marine</title>
+    <meta
+      name="description"
+      content="Marine spare parts, engine components, navigation systems, safety equipment and custom fabrication."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="products">
+    <div class="page-transition"></div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">A</span>
+          <span class="logo-text">
+            Albatros
+            <span>Marine</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span><span></span>
+          </button>
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li>
+              <a href="products.html" class="nav-link is-active">Products</a>
+            </li>
+            <li><a href="references.html" class="nav-link">References</a></li>
+            <li><a href="press.html" class="nav-link">Press Room</a></li>
+            <li><a href="company.html" class="nav-link">Company</a></li>
+            <li><a href="contact.html" class="nav-link nav-cta">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container page-hero-inner" data-reveal>
+          <p class="eyebrow">Products</p>
+          <h1>Curated marine components. Certified quality.</h1>
+          <p>
+            OEM and equivalent parts across propulsion, navigation and safety
+            systems with global sourcing and logistics.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar" data-reveal>
+            <button class="filter-chip is-active" data-filter="all">
+              All
+            </button>
+            <button class="filter-chip" data-filter="spare">
+              Spare Parts
+            </button>
+            <button class="filter-chip" data-filter="engine">
+              Engine Components
+            </button>
+            <button class="filter-chip" data-filter="navigation">
+              Navigation Systems
+            </button>
+            <button class="filter-chip" data-filter="safety">
+              Safety Equipment
+            </button>
+            <button class="filter-chip" data-filter="custom">
+              Custom Fabrication
+            </button>
+          </div>
+
+          <div class="product-grid">
+            <article
+              class="product-card"
+              data-category="spare"
+              data-reveal
+              data-product-modal
+            >
+              <h3>Sea water pump assemblies</h3>
+              <p>Complete pump units for main and auxiliary cooling systems.</p>
+              <span class="pill">Spare Parts</span>
+            </article>
+
+            <article
+              class="product-card"
+              data-category="engine"
+              data-reveal
+              data-product-modal
+            >
+              <h3>Main engine pistons &amp; liners</h3>
+              <p>Certified components for 2-stroke and 4-stroke main engines.</p>
+              <span class="pill">Engine Components</span>
+            </article>
+
+            <article
+              class="product-card"
+              data-category="navigation"
+              data-reveal
+              data-product-modal
+            >
+              <h3>ECDIS &amp; radar suites</h3>
+              <p>Integrated navigation packages with retrofit engineering.</p>
+              <span class="pill">Navigation Systems</span>
+            </article>
+
+            <article
+              class="product-card"
+              data-category="safety"
+              data-reveal
+              data-product-modal
+            >
+              <h3>Fire detection systems</h3>
+              <p>IMO compliant detection, alarm and control panels.</p>
+              <span class="pill">Safety Equipment</span>
+            </article>
+
+            <article
+              class="product-card"
+              data-category="custom"
+              data-reveal
+              data-product-modal
+            >
+              <h3>Custom deck structures</h3>
+              <p>Prefabricated steel structures engineered to class rules.</p>
+              <span class="pill">Custom Fabrication</span>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="product-modal" aria-hidden="true">
+      <div class="modal-backdrop" data-modal-close></div>
+      <div class="modal-dialog" role="dialog" aria-modal="true">
+        <button class="modal-close" aria-label="Close" data-modal-close>
+          ×
+        </button>
+        <div class="modal-body">
+          <h2 class="modal-title">Product title</h2>
+          <p class="modal-text">
+            Detailed specification, compatible makers/models, lead times and
+            logistics options will be outlined here.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-mark">A</span>
+            <span class="logo-text">
+              Albatros
+              <span>Marine</span>
+            </span>
+          </div>
+          <p>
+            Premium ship repair and marine engineering partner for the global
+            maritime industry.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="references.html">References</a></li>
+            <li><a href="press.html">Press Room</a></li>
+            <li><a href="company.html">Company</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-meta">
+          <h4>Contact</h4>
+          <p>24/7 Operations Desk</p>
+          <p><a href="mailto:ops@albatros-marine.com">ops@albatros-marine.com</a></p>
+          <p><a href="tel:+900000000000">+90 (000) 000 00 00</a></p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span id="year"></span> Albatros Marine. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
+
